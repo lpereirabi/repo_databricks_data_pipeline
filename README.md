@@ -4,6 +4,9 @@ Pipeline batch, parametrizado por data, que transforma o arquivo `marketing_AAAA
 (estrela) pronto para BI, na arquitetura **Medalhão**, com controle de cargas, logs, qualidade de dados,
 governança no Unity Catalog, CI/CD (GitHub Actions) e uma página HTML de relatórios.
 
+
+
+
 ```mermaid
 flowchart LR
   CSV["marketing_AAAAMMDD.csv<br/>(volume landing)"] --> P[preparar]
